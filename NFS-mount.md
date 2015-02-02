@@ -1,7 +1,9 @@
 ## Problem 1: Group permission on NFS
 
-Initial description by Premchandra Preetham Kukillaya:
+Initial description by Premchandra Preetham Kukillaya for HADOOP:
 https://issues.apache.org/jira/browse/HADOOP-10701
+
+Referenced in: http://ubuntuforums.org/showthread.php?t=1231263 => provided the removal of "--manage-ids" solution
 
 ### Description
 #### Initial setup:
