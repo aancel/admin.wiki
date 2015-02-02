@@ -45,7 +45,7 @@ cd: data1: Permission denied
 cd data2
 
 #### Bug solving:
-- Create a user with the primary group set as the one owning the shared directory
+- Create a user with the primary group set as the one owning the shared directory;
 - Change the main group (`newgrp`) of the user to match the one of the shared data;
 - Remove the `--manage-gids` from RPCMOUNTDOPTS in /etc/default/nfs-kernel-server;
-- Using ACLs
+- Using ACLs.
