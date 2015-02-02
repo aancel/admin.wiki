@@ -47,5 +47,5 @@ cd data2
 #### Bug solving:
 - Create a user with the primary group set as the one owning the shared directory;
 - Change the main group (`newgrp`) of the user to match the one of the shared data;
-- Remove the `--manage-gids` from RPCMOUNTDOPTS in /etc/default/nfs-kernel-server;
+- Remove the `--manage-gids` from RPCMOUNTDOPTS in /etc/default/nfs-kernel-server. Attention: this option is supposed to solve a bug with a 16 group limit in NFS (http://www.xkyle.com/solving-the-nfs-16-group-limit-problem/);
 - Using ACLs.
