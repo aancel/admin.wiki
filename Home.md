@@ -4,7 +4,7 @@ Here are a few tips for random administration tasks.
 
 ### Kernel
 
-- List all modules: find /lib/modules/`uname -r\` -type f -name "*.ko"
+- List all modules: `find /lib/modules/$(uname -r) -type f -name "*.ko"`
 
 ### Web
 - [Enable/Disable PHPMyAdmin](http://hajimu.org/?p=3112)
