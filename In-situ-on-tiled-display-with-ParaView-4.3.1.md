@@ -13,6 +13,7 @@ Tiled-display setup:
   * (optional) Specify the X server with -display <host:X.Y>
 
 Client:
+* FIRST and IMPORTANT: Check that you can access to the machine hosting the pvserver(s) 
 * Launch ParaView 4.3.1
 * Connect to the tiled-display `pvserver`
 * Enable Catalyst (via Connect and Pause Simulation in Catalyst Menu)
