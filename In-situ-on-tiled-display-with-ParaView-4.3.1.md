@@ -10,9 +10,9 @@ Tiled-display setup:
 * Ensure that you have openmpi
 * pvserver must be launched with at least as many mpi processes as there are tiles in the display
 ```
-There must be at least as many processes in the MPI job as there are tiles in the display; 
-however, adding more processes than tiles is recommended as they will all be used to perform 
-the parallel rendering.
+There must be at least as many processes in the MPI job as there are tiles 
+in the display; however, adding more processes than tiles is recommended as 
+they will all be used to perform the parallel rendering.
 ```
 [http://www.paraview.org/Wiki/Setting_up_a_ParaView_Server](http://www.paraview.org/Wiki/Setting_up_a_ParaView_Server)
 
