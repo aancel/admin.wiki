@@ -9,3 +9,5 @@ For ParaView:
 
 Authorize ssh connection to the live Distrib:
 * Configure firewall with command: `drakfirewall`
+* Add ports needed for apps (example: ParaView)
+* Or totally disable firewall to avoid problems
