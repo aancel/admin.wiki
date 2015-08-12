@@ -15,3 +15,7 @@ Random tips for using oar and tools on Marseille mésocentre from the CIRM.
 
 Debug your running app:   
 top, strace -p et gstack   
+
+## Modules
+To ensure that modules, especially Python modules, works correctly with cmake, check that the CMAKE_PREFIX_PATH is set in the module definition. Don't hesitate to re-create modules from the system if they seem to be missing the CMAKE_PREFIX_PATH.
+You can for example end up with detection error in cmake, with partial detection of a loaded Python module (e.g. Python/2.7.3) and partial detection of the system install python (2.6). This can cause errors like `_PyUnicodeUCS4_AsDefaultEncodedString`, where the two libraries have different encodings. 
