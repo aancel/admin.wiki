@@ -22,3 +22,9 @@ You can for example end up with detection error in cmake, with partial detection
 
 Example:
 Loading into a Python module: PYTHONHOME, PYTHONPATH, PATH is not enough to ensure correct detection from cmake (e.g. VTK cmake step)
+
+## SSHFS on OS X:
+Install:
+* OS X Fuse and SSHFS: https://osxfuse.github.io/
+* Install OS X Fuse with MacFuse Compatibility Layer (Important for GUI), and SSHFS
+* Install Macfusion: http://macfusionapp.org/ and use a friendly GUI to mount with SSHFS
