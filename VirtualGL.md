@@ -51,7 +51,13 @@ For the TurboVNC clients, you can find them at the same [address](http://sourcef
 * Connect using TurboVNC client. (The screen will appear black but X is launched)
 * In a terminal on the server
   * export the DISPLAY variable to the value used by vncserver
-  * Launch an X App (with vglrun to have 3D acceleration
+  * Launch an X App (with vglrun to have 3D acceleration)
+
+* To use a desktop environment, you can launch the following application:
+```
+gnome-wm &
+gnome-panel &
+```
 
 ### Tips
 
