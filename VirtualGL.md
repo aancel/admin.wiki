@@ -25,6 +25,12 @@ service lightdm stop
 # Add root to the vglusers group
 
 service lightdm start
+
+# Sanity check for restricted access to 3D X Server
+xauth merge /etc/opt/VirtualGL/vgl_xauth_key
+xdpyinfo -display :0
+/opt/VirtualGL/bin/glxinfo -display :0 -c
+# Check that the Graphic card is indeed used and not Mesa
+
 ```
 For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files)
-```
