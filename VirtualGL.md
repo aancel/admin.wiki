@@ -25,5 +25,6 @@ service lightdm stop
 # Add root to the vglusers group
 
 service lightdm start
-For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files).
+```
+For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files)
 ```
