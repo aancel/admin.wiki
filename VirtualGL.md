@@ -14,6 +14,9 @@ Download the following packages for the server:
 
 ### Installation
 * Install virtualgl on Ubuntu, by installing the deb [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd005001)
+```
+sudo dpkg -i virtualgl_2.4.1_amd64.deb
+```
 * Grant access to the 3D X server [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd006001)
 ```
 # log as root
@@ -33,4 +36,9 @@ xdpyinfo -display :0
 # Check that the Graphic card is indeed used and not Mesa
 
 ```
+* Install TurboVNC [link](https://cdn.rawgit.com/TurboVNC/turbovnc/2.0/doc/index.html#hd005001)
+```
+sudo dpkg -i turbovnc_2.0_amd64.deb
+```
+
 For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files)
