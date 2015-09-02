@@ -42,3 +42,10 @@ sudo dpkg -i turbovnc_2.0_amd64.deb
 ```
 
 For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files)
+
+Tips
+
+* Export PATH variables:
+```
+export PATH=/opt/TurboVNC/bin:$PATH
+```
