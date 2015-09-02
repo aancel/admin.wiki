@@ -2,7 +2,7 @@
 
 A small guide to setup VirtualGL and VNC on Ubuntu:
 
-### Init
+### Inititalization
 
 First, make your choice between TurboVNC or TigerVNC, both support VirtualGL with diffrences, make your mind on this page describing the differences between the 2: [link](http://www.turbovnc.org/About/TigerVNC)
 
@@ -12,4 +12,18 @@ Download the following packages for the server:
 * The .deb package for VirtualGL on [sourceforge](http://sourceforge.net/projects/virtualgl/files/) (latest version: 2.4.1)
 * The .deb package for TurboVNC on [sourceforge](http://sourceforge.net/projects/turbovnc/files/) (latest version: 2.0)
 
+### Installation
+* Install virtualgl on Ubuntu, by installing the deb [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd005001)
+* Grant access to the 3D X server [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd006001)
+```
+# log as root
+service lightdm stop
+/opt/VirtualGL/bin/vglserver_config
+# See link for how to answer question
+# For maximum seucrity answer recommended answers
+
+# Add root to the vglusers group
+
+service lightdm start
 For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files).
+```
