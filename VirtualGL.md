@@ -43,7 +43,17 @@ sudo dpkg -i turbovnc_2.0_amd64.deb
 
 For the TurboVNC clients, you can find them at the same [address](http://sourceforge.net/projects/turbovnc/files)
 
-Tips
+### Use
+
+* Launch the `vncserver` on the server. Possible options:
+  * -opt: enable One Time Password
+  * -geometry <width>x<height>: specify size of the window
+* Connect using TurboVNC client. (The screen will appear black but X is launched)
+* In a terminal on the server
+  * export the DISPLAY variable to the value used by vncserver
+  * Launch an X App (with vglrun to have 3D acceleration
+
+### Tips
 
 * Export PATH variables:
 ```
