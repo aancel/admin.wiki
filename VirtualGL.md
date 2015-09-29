@@ -13,6 +13,13 @@ Download the following packages for the server:
 * The .deb package for TurboVNC on [sourceforge](http://sourceforge.net/projects/turbovnc/files/) (latest version: 2.0)
 
 ### Installation
+
+* Make sure you have drivers with 3D acceleration installed. Example for nvidia:
+```
+sudo apt-get update
+sudo apt-get install nvidia-346-dev
+```
+
 * Install virtualgl on Ubuntu, by installing the deb [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd005001)
 ```
 sudo dpkg -i virtualgl_2.4.1_amd64.deb
@@ -23,7 +30,7 @@ sudo dpkg -i virtualgl_2.4.1_amd64.deb
 service lightdm stop
 /opt/VirtualGL/bin/vglserver_config
 # See link for how to answer question
-# For maximum seucrity answer recommended answers
+# For maximum sevurity answer recommended answers
 
 # Add root to the vglusers group
 
