@@ -28,6 +28,17 @@ autoreconf -fi
 make -j 32 install
 ```
 
+Set up the correct library paths and PKG_CONFIG_PATH to the mesa libraries (using `module` for example), the build glu:
+```
+# Download from ftp://ftp.freedesktop.org/pub/mesa/glu/
+# Extract
+# Configure and build
+./configure --enable-osmesa --prefix=/data/software/install/glu/9.0.0/gcc-4.9.0 --enable-shared=osmesa
+make -j 32 install
+```
+
+Set up the correct library paths for Glu.
+
 Then build ParaView:
 ```
 export MESA_INSTALL_PREFIX=...
