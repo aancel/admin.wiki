@@ -53,9 +53,9 @@ cmake /data/software/src/ParaView/ParaView-v4.4.0-source \
 -DVTK_USE_X=OFF \
 -DOPENGL_INCLUDE_DIR=${MESA_INSTALL_PREFIX}/include \
 -DOPENGL_gl_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.so \
--DOPENGL_glu_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libGLU.a \
+-DOPENGL_glu_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libGLU.so \
 -DVTK_OPENGL_HAS_OSMESA=ON \
 -DOSMESA_INCLUDE_DIR=${MESA_INSTALL_PREFIX}/include \
--DOSMESA_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.a \
+-DOSMESA_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.so \
 -DCMAKE_INSTALL_PREFIX=/data/software/install/ParaView/4.4.0-mesa/gcc-4.9.0/openmpi-1.8.5
 ```
