@@ -21,7 +21,7 @@ autoreconf -fi
     --enable-gallium-osmesa \
     --enable-gallium-llvm=yes \
     --enable-llvm-shared-libs \
-    --enable-static=yes \
+    --enable-shared=yes \
     --disable-gles1 \
     --disable-gles2 \
     --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0
