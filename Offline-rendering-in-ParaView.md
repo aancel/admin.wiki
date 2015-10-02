@@ -7,8 +7,8 @@ To do so, first build mesa:
 # Configure with:
 autoreconf -fi
 ./configure \
-    CXXFLAGS="-O2 -g -DDEFAULT_SOFTWARE_DEPTH_BITS=31" \
-    CFLAGS="-O2 -g -DDEFAULT_SOFTWARE_DEPTH_BITS=31" \
+    CXXFLAGS="-O2 -fPIC -g -DDEFAULT_SOFTWARE_DEPTH_BITS=31" \
+    CFLAGS="-O2 -fPIC -g -DDEFAULT_SOFTWARE_DEPTH_BITS=31" \
     --disable-xvmc \
     --disable-glx \
     --disable-dri \
@@ -20,10 +20,10 @@ autoreconf -fi
     --with-egl-platforms="" \
     --enable-gallium-osmesa \
     --enable-gallium-llvm=yes \
-    --with-llvm-shared-libs \
+    --enable-llvm-shared-libs \
+    --enable-static=yes \
     --disable-gles1 \
     --disable-gles2 \
-    --enable-static=yes \
     --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0
 
 make -j 32 install
@@ -36,7 +36,7 @@ Then build glu:
 # Download from ftp://ftp.freedesktop.org/pub/mesa/glu/
 # Extract
 # Configure and build
-./configure --enable-osmesa --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0 --enable-shared=yes
+CFLAGS="-fPIC -O2" CXXFLAGS="-fPIC -O2" ./configure --enable-osmesa=yes --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0 --enable-shared=osmesa
 make -j 32 install
 ```
 
