@@ -28,12 +28,14 @@ autoreconf -fi
 make -j 32 install
 ```
 
-Set up the correct library paths and PKG_CONFIG_PATH to the mesa libraries (using `module` for example), the build glu (You can also install it in the same dir as osmesa -> easier):
+Set up the correct library paths and PKG_CONFIG_PATH to the mesa libraries (using `module` for example).
+Install it in the same dir as osmesa -> easier
+Then build glu:
 ```
 # Download from ftp://ftp.freedesktop.org/pub/mesa/glu/
 # Extract
 # Configure and build
-./configure --enable-osmesa --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0 --enable-shared=osmesa
+./configure --enable-osmesa --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0 --enable-shared
 make -j 32 install
 ```
 
@@ -42,7 +44,6 @@ Set up the correct library paths for Glu.
 Then build ParaView:
 ```
 export MESA_INSTALL_PREFIX=...
-export GLU_INSTALL_PREFIX=...
 
 cmake /data/software/src/ParaView/ParaView-v4.4.0-source \
 -DPARAVIEW_ENABLE_CATALYST=ON -DPARAVIEW_ENABLE_PYTHON=ON \
@@ -51,7 +52,7 @@ cmake /data/software/src/ParaView/ParaView-v4.4.0-source \
 -DVTK_USE_X=OFF \
 -DOPENGL_INCLUDE_DIR=${MESA_INSTALL_PREFIX}/include \
 -DOPENGL_gl_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.so \
--DOPENGL_glu_LIBRARY=${GLU_INSTALL_PREFIX}/lib/libGLU.so \
+-DOPENGL_glu_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libGLU.a \
 -DVTK_OPENGL_HAS_OSMESA=ON \
 -DOSMESA_INCLUDE_DIR=${MESA_INSTALL_PREFIX}/include \
 -DOSMESA_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.a \
