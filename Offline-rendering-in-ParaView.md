@@ -42,6 +42,7 @@ Set up the correct library paths for Glu.
 Then build ParaView:
 ```
 export MESA_INSTALL_PREFIX=...
+export GLU_INSTALL_PREFIX=...
 
 cmake /data/software/src/ParaView/ParaView-v4.4.0-source \
 -DPARAVIEW_ENABLE_CATALYST=ON -DPARAVIEW_ENABLE_PYTHON=ON \
@@ -50,7 +51,7 @@ cmake /data/software/src/ParaView/ParaView-v4.4.0-source \
 -DVTK_USE_X=OFF \
 -DOPENGL_INCLUDE_DIR=${MESA_INSTALL_PREFIX}/include \
 -DOPENGL_gl_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.so \
--DOPENGL_glu_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libGLU.so \
+-DOPENGL_glu_LIBRARY=${GLU_INSTALL_PREFIX}/lib/libGLU.so \
 -DVTK_OPENGL_HAS_OSMESA=ON \
 -DOSMESA_INCLUDE_DIR=${MESA_INSTALL_PREFIX}/include \
 -DOSMESA_LIBRARY=${MESA_INSTALL_PREFIX}/lib/libOSMesa.a \
