@@ -35,7 +35,7 @@ Then build glu:
 # Download from ftp://ftp.freedesktop.org/pub/mesa/glu/
 # Extract
 # Configure and build
-./configure --enable-osmesa --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0 --enable-shared
+./configure --enable-osmesa --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0 --enable-shared=yes
 make -j 32 install
 ```
 
