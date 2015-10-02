@@ -22,6 +22,7 @@ autoreconf -fi
     --enable-gallium-llvm=yes \
     --with-llvm-shared-libs \
     --enable-shared-glapi \
+    --enable-static \
     --prefix=/data/software/install/mesa/11.0.2/gcc-4.9.0
 
 make -j 32 install
