@@ -15,4 +15,4 @@ To use the libraries with OpenCL:
 ```
 module load tools/AMD-APP-SDK/3.0
 module load libs/StarPU/1.1.5
-``
+```
