@@ -18,6 +18,8 @@ Download the following packages for the server:
 ```
 sudo apt-get update
 sudo apt-get install nvidia-346-dev
+# Configure xorg.conf
+sudo nvidia-xconfig
 ```
 
 * Install virtualgl on Ubuntu, by installing the deb [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd005001)
