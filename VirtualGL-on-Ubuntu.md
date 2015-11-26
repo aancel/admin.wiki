@@ -24,6 +24,8 @@ sudo nvidia-xconfig
 
 * Ubuntu uses [DKMS](https://help.ubuntu.com/community/DKMS) to dynamically build the modules, so the nvidia drive module should be in `/lib/modules/<kernel-version>/updates/dkms/`. The driver also seems to be name after the version installed, e.g. if you installed `nvidia-352`, the module to load should be named `nvidia_352`.
 
+* If you plan to reconfigure your X server with `X -configure`, do not remove the nouveau driver, otherwise you might end up with an error of the type `[drm] KMS not enabled` in X log (see [link](https://lists.debian.org/debian-x/2015/05/msg00349.html))
+
 * Install virtualgl on Ubuntu, by installing the deb [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd005001)
 ```
 sudo dpkg -i virtualgl_2.4.1_amd64.deb
