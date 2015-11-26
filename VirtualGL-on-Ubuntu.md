@@ -22,6 +22,8 @@ sudo apt-get install nvidia-346-dev
 sudo nvidia-xconfig
 ```
 
+* Ubuntu uses [DKMS](https://help.ubuntu.com/community/DKMS) to dynamically build the modules, so the nvidia drive module should be in `/lib/modules/<kernel-version>/updates/dkms/`. The driver also seems to be name after the version installed, e.g. if you installed `nvidia-352`, the module to load should be named `nvidia_352`.
+
 * Install virtualgl on Ubuntu, by installing the deb [link](https://cdn.rawgit.com/VirtualGL/virtualgl/2.4.1/doc/index.html#hd005001)
 ```
 sudo dpkg -i virtualgl_2.4.1_amd64.deb
