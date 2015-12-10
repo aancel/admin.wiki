@@ -10,11 +10,12 @@ First, if Windows is installed in UEFI mode, you should install Ubuntu in the sa
 
 * Install Ubuntu
   * Automatic install should ensure that the the /boot/efi partition is taken into account
-  * When performing a manual install (notably to separate / from /home). You will have to check if it has been correctly taken into account. You can do this by mounting the EFI partition and check that an "ubuntu" directory exists in the "EFI" directory. If it is not present, you can try the `boot-repair` tool [https://help.ubuntu.com/community/Boot-Repair](https://help.ubuntu.com/community/Boot-Repair). Check right after that is is present, if not, you might have to search the internet for your specific computer.
+  * When performing a manual install (notably to separate / from /home), you will have to check if it has been correctly taken into account. After the installation, you can do this either by looking for an entry in /etc/fstab for /boot/efi or by mounting the EFI partition and check that an "ubuntu" directory exists in the "EFI" directory. If it is not present, you can try the `boot-repair` tool [https://help.ubuntu.com/community/Boot-Repair](https://help.ubuntu.com/community/Boot-Repair). Check right after that is is present, if not, you might have to search the internet for your specific computer.
 
 * If the PC doesn't boot up in grub, then Windows might have taken hold of the UEFI boot, to fix this:
   * First take note of the position of the windows boot path in the UEFI bootloader, or better make a backup of UEFI files,
-  * Boot into Windows and edit the configuration of the bootloader in an administrator terminal: (ensure that the directory used exists !)
+  * Boot into Windows, and check the current configuration of the boot manager with the `bcdedit` command in an administrator terminal. There is a chance that the `path` entry of the boot manager references the efi file of Windows. 
+  * Edit the configuration of the bootloader in an administrator terminal to change the path taken by the boot manager: (ensure that the directory you use exists !)
 ```
 # Use this line if you have secure boot disabled (recommended)
 bcdedit /set {bootmgr} path \EFI\ubuntu\grubx64.efi
