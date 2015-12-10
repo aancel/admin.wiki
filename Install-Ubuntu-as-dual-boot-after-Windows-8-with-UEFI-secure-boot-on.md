@@ -3,7 +3,7 @@ This small page is designed to counter problems arising when installing Ubuntu a
 First, if Windows is installed in UEFI mode, you should install Ubuntu in the same mode, otherwise you will have to switch modes to go from one system to the other.
 
 * Use a live image
-* When the live image boots, if you have a list of items then you are in UEFI, but if you have two icons at the bottom the BIOS is not set for UEFI mode.
+* When the live image boots, if you have a list of items then you are in UEFI, but if you have two icons at the bottom the BIOS is not set for UEFI mode (check [here](https://help.ubuntu.com/community/UEFI#Identifying_if_the_computer_boots_the_Ubuntu_DVD_in_UEFI_mode))
 * Select try Ubuntu
 * Check the available partitions, there should be a relatively small partition (< 500Mo) marked as bootable. This is the UEFI partition.
 * You can mount it to check the UEFI files.
@@ -26,3 +26,4 @@ bcdedit /set {bootmgr} path \EFI\ubuntu\shimx64.efi
 
 Links:
 * [https://askubuntu.com/questions/221835/installing-ubuntu-on-a-pre-installed-windows-with-uefi](https://askubuntu.com/questions/221835/installing-ubuntu-on-a-pre-installed-windows-with-uefi)
+* [https://help.ubuntu.com/community/UEFI](https://help.ubuntu.com/community/UEFI)
