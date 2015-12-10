@@ -13,8 +13,16 @@ First, if Windows is installed in UEFI mode, you should install Ubuntu in the sa
   * When performing a manual install (notably to separate / from /home). You will have to check if it has been correctly taken into account. You can do this by mounting the EFI partition and check that an "ubuntu" directory exists in the "EFI" directory. If it is not present, you can try the `boot-repair` tool [https://help.ubuntu.com/community/Boot-Repair](https://help.ubuntu.com/community/Boot-Repair). Check right after that is is present, if not, you might have to search the internet for your specific computer.
 
 * If the PC doesn't boot up in grub, then Windows might have taken hold of the UEFI boot, to fix this:
-  * First not the position of the windows boot path in the UEFI bootloader, or better make a backup of UEFI files,
+  * First take note of the position of the windows boot path in the UEFI bootloader, or better make a backup of UEFI files,
   * Boot into Windows and edit the configuration of the bootloader in an administrator terminal: (ensure that the directory used exists !)
 ```
+# Use this line if you have secure boot disabled (recommended)
 bcdedit /set {bootmgr} path \EFI\ubuntu\grubx64.efi
+
+# Use this line if you have secure boot enabled
+bcdedit /set {bootmgr} path \EFI\ubuntu\shimx64.efi
 ```
+
+
+Links:
+* [https://askubuntu.com/questions/221835/installing-ubuntu-on-a-pre-installed-windows-with-uefi](https://askubuntu.com/questions/221835/installing-ubuntu-on-a-pre-installed-windows-with-uefi)
