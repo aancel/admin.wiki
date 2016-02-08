@@ -14,8 +14,10 @@ Tested with: 358.16
 
 Get and install the EGL includes: (from https://www.khronos.org/registry/egl/)
 ```
+# In <egl_install_dir>/include/EGL, put:
 wget https://www.khronos.org/registry/egl/api/EGL/egl.h
 wget https://www.khronos.org/registry/egl/api/EGL/eglext.h
 wget https://www.khronos.org/registry/egl/api/EGL/eglplatform.h
+# In <egl_install_dir>/include/KHR, put:
 wget https://www.khronos.org/registry/egl/api/KHR/khrplatform.h
 ```
