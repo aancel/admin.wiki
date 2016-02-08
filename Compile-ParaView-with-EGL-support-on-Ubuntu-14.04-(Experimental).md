@@ -52,3 +52,8 @@ cmake .. \
 -DEGL_INCLUDE_DIR=/data/software/install/EGL/include \
 -DCMAKE_INSTALL_PREFIX=/data/software/install/ParaView/5.0.0.egl/gcc-4.9.0/openmpi-1.10.0
 ```
+
+Kitware links:
+- Annouce: https://blog.kitware.com/paraview-5-0-0-available-for-download/
+- Annouce: https://blog.kitware.com/kitware-unleashes-brand-new-rendering-backend-in-paraview-5-0/
+- Configuration: https://blog.kitware.com/off-screen-rendering-through-the-native-platform-interface-egl/
