@@ -1,18 +1,22 @@
 (Rough notes ahead)
 
+<!--
 If you are using the old system drivers (352)
 Compile libglvnd (https://github.com/NVIDIA/libglvnd) 
 - integrated since driver 355
 - install xserver-xorg-dev: sudo apt-get install xserver-xorg-dev-lts-trusty
 - ./autogen.sh && ./configure --prefix=<install_dir> && make && make install
+-->
 
-
-Download & install recent drivers:
+* Download & install recent NVidia drivers (At least 355, for GLdispatch support; the current configuration was tested with: 358.16):
 https://help.ubuntu.com/community/NvidiaManual
 
-Tested with: 358.16
+* Ensure that the drivers are correctly installed, you should have:
+  * libGL.so.<version>
+  * libEGL_nvidia.so (or similar)
+  * libGLdispatch.so.0
 
-Get and install the EGL includes: (from https://www.khronos.org/registry/egl/)
+* Get and install the EGL includes: (from https://www.khronos.org/registry/egl/)
 ```
 # In <egl_install_dir>/include/EGL, put:
 wget https://www.khronos.org/registry/egl/api/EGL/egl.h
