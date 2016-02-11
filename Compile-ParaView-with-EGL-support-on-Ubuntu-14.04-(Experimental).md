@@ -71,7 +71,7 @@ pvserver --disable-xdisplay-test
 
 * Connect your local ParaView instance to the pvserver
 
-* Make sure remote rendering is enabled: Go into ParaView -> About ParaView -> Connection information and check that the OpenGL renderer corresponds to the graphics card on the server. 
+* Make sure remote rendering is enabled: Go into `ParaView -> About ParaView -> Connection information` and check that the OpenGL renderer corresponds to the graphics card on the server. 
 
 Kitware links:
 - Annouce: https://blog.kitware.com/paraview-5-0-0-available-for-download/
