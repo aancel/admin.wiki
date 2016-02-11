@@ -59,12 +59,12 @@ cmake .. \
 -DCMAKE_INSTALL_PREFIX=/data/software/install/ParaView/5.0.0.egl/gcc-4.9.0/openmpi-1.10.0
 ```
 
-* Preparing the environment: make sure that no DISPLAY variable is set, either by an X server or ssh (-X or -Y):
+* Prepare the environment: make sure that no DISPLAY variable is set, either by an X server or ssh (-X or -Y):
 ```
 unset DISPLAY
 ```
 
-* Launching the `pvserver` for remote rendering (As of now, the `--disable-xdisplay-test` seems to be needed for remote rendering to work):
+* Launch the `pvserver` for remote rendering (As of now, the `--disable-xdisplay-test` seems to be needed for remote rendering to work):
 ```
 pvserver --disable-xdisplay-test
 ```
