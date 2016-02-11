@@ -16,6 +16,8 @@ https://help.ubuntu.com/community/NvidiaManual
   * libEGL_nvidia.so (or similar)
   * libGLdispatch.so.0
 
+* You can check the features of your graphic card with `nvidia-smi`. If you are using a K80 and GPU Compute mode is marked as N/A, you should however be able to use OpenGL with the K80. As [this link](https://devblogs.nvidia.com/parallelforall/interactive-supercomputing-in-situ-visualization-tesla-gpus/) explains, OpenGL is enabled on K40 and K80.
+
 * Get and install the EGL includes: (from https://www.khronos.org/registry/egl/)
 ```
 # In <egl_install_dir>/include/EGL, put:
@@ -26,7 +28,7 @@ wget https://www.khronos.org/registry/egl/api/EGL/eglplatform.h
 wget https://www.khronos.org/registry/egl/api/KHR/khrplatform.h
 ```
 
-ParaView configuration:
+* ParaView configuration:
 ```
 # Explanation line
 cmake .. \
@@ -55,6 +57,16 @@ cmake .. \
 -DEGL_gldispatch_LIBRARY=/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0 \ 
 -DEGL_INCLUDE_DIR=/data/software/install/EGL/include \
 -DCMAKE_INSTALL_PREFIX=/data/software/install/ParaView/5.0.0.egl/gcc-4.9.0/openmpi-1.10.0
+```
+
+* Preparing the environment: make sure that no DISPLAY variable is set, either by an X server or ssh (-X or -Y):
+```
+unset DISPLAY
+```
+
+* Launching the `pvserver` for remote rendering (As of now, the `--disable-xdisplay-test` seems to be needed for remote rendering to work):
+```
+pvserver --disable-xdisplay-test
 ```
 
 Kitware links:
