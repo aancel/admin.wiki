@@ -42,9 +42,9 @@ cmake .. \
 # + You would end up with X errors during the build, like XCreateWindow ...
 -DVTK_USE_X=OFF -DPARAVIEW_BUILD_QT_GUI=OFF \
 # Manually specify GLdispatch library, no .so in nvidia drivers
--DEGL_gldispatch_LIBRARY=/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0 \
+-DEGL_gldispatch_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0 \
 # Manually specify EGL includes, with the previously described layout 
--DEGL_INCLUDE_DIR=/data/software/install/EGL/include \
+-DEGL_INCLUDE_DIR:PATH=/data/software/install/EGL/include \
 # Install in this directory (change it)
 -DCMAKE_INSTALL_PREFIX=/data/software/install/ParaView/5.0.0.egl/gcc-4.9.0/openmpi-1.10.0
 
@@ -54,8 +54,8 @@ cmake .. \
 -DPARAVIEW_INSTALL_DEVELOPMENT_FILES=ON -DPARAVIEW_USE_MPI=ON \
 -DVTK_RENDERING_BACKEND=OpenGL2 -DVTK_USE_OFFSCREEN_EGL=ON \
 -DVTK_USE_X=OFF -DPARAVIEW_BUILD_QT_GUI=OFF \
--DEGL_gldispatch_LIBRARY=/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0 \ 
--DEGL_INCLUDE_DIR=/data/software/install/EGL/include \
+-DEGL_gldispatch_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0 \ 
+-DEGL_INCLUDE_DIR:PATH=/data/software/install/EGL/include \
 -DCMAKE_INSTALL_PREFIX=/data/software/install/ParaView/5.0.0.egl/gcc-4.9.0/openmpi-1.10.0
 ```
 
