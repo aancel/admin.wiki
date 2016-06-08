@@ -40,7 +40,7 @@ brew install homebrew/science/petsc
 
 ## Windows
 
-You can install FreeFem++ using the installer (precompiled version) located at [this address](http://www.freefem.org/ff++/download.php)
+You can install FreeFem++ using the installer (precompiled version) located at [this address](http://www.freefem.org/ff++/download.php).
 
 For PETSc, you would have to compile it. Alternatively, you can use the Virtual Machine that will be provided, see the corresponding section for more information.
 
