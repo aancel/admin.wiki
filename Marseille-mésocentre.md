@@ -3,10 +3,11 @@ Random tips for using oar and tools on Marseille mésocentre from the CIRM.
 ## Oar
 * Oar usage: https://equipex-mesocentre.univ-amu.fr/oar/   
    
-* List all nodes with their properties: `oarnodes`
+* List all nodes with their properties: `oarnodes`    
 * List only node names: `oarnodes -l`
 
-* Interactive job: `oarsub -I ...`   
+* Interactive job: `oarsub -I ...`
+  * Example: `oarsub -l cpu=2,walltime=20:00:00 -l cpu=4,walltime=10:00:00 -l cpu=8,walltime=5:00:00 ./script.sh`  
 * Batch: `oarsub -S ./mon_script.oar` (TODO: `chmod 755 ./mon_script.oar`)   
 * List jobs for user: `oarstat -u <user>`   
 * More descriptive list for user: `oarstat -u <user> -f`   
