@@ -14,6 +14,11 @@ Random tips for using oar and tools on Marseille mésocentre from the CIRM.
 * Connect to the node on which the job runs: `oarsub -C <jobid>`   
 * SSH to the nodes running a job: `OAR_JOB_ID=<jobid> oarsh <node>`   
 
+### GPU Computing
+
+* Allocate an interactive job on 1 node with 1 gpu: `oarsub -I -l host=1/gpunum=1 -p gpu`
+
+### Visualisation
 * Visu: https://equipex-mesocentre.univ-amu.fr/visu/
   * From the CIRM, you need to connect to the CIRM wifi to access to the visu nodes, not eduroam
 
