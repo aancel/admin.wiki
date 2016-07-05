@@ -2,6 +2,13 @@ Welcome to the admin wiki!
 
 Here are a few tips for random administration tasks. 
 
+### Events
+
+#### CEMRACS
+
+- 2016 - Practical sessions: [link](https://github.com/aancel/admin/wiki/%5BCEMRACS-2016%5D-Practical-sessions)
+- 2016 - General information: [link](https://github.com/aancel/admin/wiki/CEMRACS-2016)
+
 ### Kernel
 
 - List all modules: `find /lib/modules/$(uname -r) -type f -name "*.ko"`
