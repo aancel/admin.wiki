@@ -83,8 +83,9 @@ Before building the image, try typing `vagrant`. It should display information a
 
 You are now ready to built the virtual system, to do so, type the following command (You must be in the same directory as the Vagrantfile):
 ```
-vagrant up --provider=virtualbox
+vagrant up
 ```
+Additionally, you can specify the provider with the `--provider=virtualbox`. If you have other virtualization software, it will ensure that you use VirtualBox.
 The build will start and install all the required dependencies automatically. During the process, VirtualBox should open a window showing the launch of the virtual image. The process will not be over until the `vagrant up` command ends.
 
 Once the `vagrant up` command has finished. Reboot the virtual system, with the following commands:
