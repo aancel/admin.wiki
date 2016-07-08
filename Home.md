@@ -18,7 +18,7 @@ Here are a few tips for random administration tasks.
 - 2016 - Practical sessions: [link](https://github.com/aancel/admin/wiki/[CEMRACS-2016]-Practical-sessions)
 - 2016 - General Information: [link](https://github.com/aancel/admin/wiki/CEMRACS-2016)
 - Marseille Mesocenter: [link](https://github.com/aancel/admin/wiki/Marseille-m%C3%A9socentre)
-
+- [Admin] Box package creation and import
 
 ### Kernel
 
