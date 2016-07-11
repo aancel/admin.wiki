@@ -88,6 +88,9 @@ Vagrant.configure(2) do |config|
   # Example for VirtualBox:
   #
   config.vm.provider "virtualbox" do |vb|
+    # Change the name the VB
+    vb.name = "CEMRACS-2016"
+
     # Display the VirtualBox GUI when booting the machine
     vb.gui = true
   
@@ -110,13 +113,8 @@ Vagrant.configure(2) do |config|
       echo 'BACKSPACE="guess"' >> /etc/default/keyboard
     fi
 
-    # changin ubuntu user password
+    # Change ubuntu user password
     echo "ubuntu:cemracs" | chpasswd      
-    if [[ -z `cat /etc/passwd | grep cemracs` ]]; then
-      useradd -m -s /bin/bash -U cemracs
-      echo "cemracs:cemracs" | chpasswd      
-      echo "cemracs ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
-    fi
 
     echo "Installing packages"
     # Do not ask for graphical confirmations and assume default config with DEBIAN_FRONTEND=noninteractive
