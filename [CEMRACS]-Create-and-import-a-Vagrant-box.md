@@ -54,4 +54,8 @@ end
 
 ``` 
 If you prefer to start from zero, uou can also create an empty Vagrantfile with `vagrant init CEMRACS-2016`
-* vagrant up
+
+* Load the VM from the box and start it with:
+```
+vagrant up
+```
