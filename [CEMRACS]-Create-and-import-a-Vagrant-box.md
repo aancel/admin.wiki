@@ -53,7 +53,7 @@ Vagrant.configure(2) do |config|
 end
 
 ``` 
-If you prefer to start from zero, uou can also create an empty Vagrantfile with `vagrant init CEMRACS-2016`
+If you prefer to start from zero, you can also create an empty Vagrantfile with `vagrant init CEMRACS-2016`
 
 * Load the VM from the box and start it with:
 ```
