@@ -3,9 +3,9 @@
 * Write the required Vagrantfile to build the virtual machine and build it
 * Create the box using the following command:
 ```
-vagrant package --base "CEMRACS"
+vagrant package --base "CEMRACS-2016"
 ```
-with `bname` being the virtual machine name (e.g. for VirtualBox, the name that has been set with vb.name or the one displayed in the interface of VirtualBox)
+with --base specifies the virtual machine name (e.g. for VirtualBox, the name that has been set with vb.name or the one displayed in the interface of VirtualBox)
 
 ## Import the vagrant box
 
