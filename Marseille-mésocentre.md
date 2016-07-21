@@ -3,7 +3,7 @@ Random tips for using oar and tools on Marseille mésocentre from the CIRM.
 ## SSH access 
 
 The login machine for Marseille HPC center is named `login.ccamu.u-3mrs.fr`.
-To ease the ssh connection to the access node, you can add the following information in your `.ssh.config` file:
+To ease the ssh connection to the access node, you can add the following information in your `.ssh/config` file:
 ```
 Host rheticus
     User username
