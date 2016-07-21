@@ -38,6 +38,12 @@ cd ${PREVPATH}
 
 Then when issuing a `module avail` command the new modules should appear.
 
+### Project profiles
+
+Regarding to the modules you asked for, they can be listed with the `module avail` command.
+To ensure that you don't encounter any issue with compatibility, a special module named `project.profile` is also created, where project is the name of your project.
+This specific module will load all the software you asked for.
+
 ### Useful module commands
 
 The module command allow you to load environment variables that makes new software accessible to you. Those pieces of software are software built outside of the packaging system.
