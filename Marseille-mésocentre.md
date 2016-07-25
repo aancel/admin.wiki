@@ -1,5 +1,6 @@
 Tips for using oar and tools on Marseille mésocentre from the CIRM.   
 Somme useful links on the official website:   
+* Available submission queue: [here](https://equipex-mesocentre.univ-amu.fr/choix-des-ressources/)
 * Hardware configuration: [here](https://equipex-mesocentre.univ-amu.fr/architecture/)
 * Installed software: [here](https://equipex-mesocentre.univ-amu.fr/logiciels-2/)
 * Tutorials: [here](https://equipex-mesocentre.univ-amu.fr/les-tutoriaux/)
