@@ -30,6 +30,7 @@ Here are a few tips for random administration tasks.
 
 ### Web
 - [Enable/Disable PHPMyAdmin](http://hajimu.org/?p=3112)
+- [Install Ampache for Windows 10 Bash + Android access](https://github.com/aancel/admin/wiki/Install-Ampache-on-Windows-10-with-Bash---Android-access)
 
 ### NFS
 - [NFS Mount shows ownership as nobody/nobody](https://github.com/aancel/admin/wiki/NFS-mount-shows-ownership-as-nobody-nobody)   
