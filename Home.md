@@ -2,23 +2,26 @@ Welcome to the admin wiki!
 
 Here are a few tips for random administration tasks. 
 
-### Admin
+### Work
 
-- Install Ubuntu as dual boot after Windows 8 (UEFI secure boot): [link](https://github.com/aancel/admin/wiki/Install-Ubuntu-as-dual-boot-after-Windows-8-with-UEFI-secure-boot-on)
+#### Software
 
-### Software
-
-#### ParaView
+##### ParaView
 
 - Compiler ParaView with EGL support on Ubuntu 14.04: [link](https://github.com/aancel/admin/wiki/Compile-ParaView-with-EGL-support-on-Ubuntu-14.04)
 - In-situ on tiled display with ParaView 4.3.1: [link](https://github.com/aancel/admin/wiki/In-situ-on-tiled-display-with-ParaView-4.3.1)
 
-#### CEMRACS
+##### CEMRACS
 
 - 2016 - Practical sessions: [link](https://github.com/aancel/admin/wiki/[CEMRACS-2016]-Practical-sessions)
 - 2016 - General Information: [link](https://github.com/aancel/admin/wiki/CEMRACS-2016)
 - Marseille Mesocenter: [link](https://github.com/aancel/admin/wiki/Marseille-m%C3%A9socentre)
 - [Admin] Box package creation and import
+
+### PC Admin
+
+- Install Ubuntu as dual boot after Windows 8 (UEFI secure boot): [link](https://github.com/aancel/admin/wiki/Install-Ubuntu-as-dual-boot-after-Windows-8-with-UEFI-secure-boot-on)
+
 
 ### Kernel
 
