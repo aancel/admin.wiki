@@ -68,10 +68,15 @@ If ampache is not accessible on other computer of the same LAN, allow access to 
 
 ## Starting Ampache
 To start ampache (Launch the shell as administrator otherwise problem with network):
+```
 sudo /etc/init.d/apache2 start
 sudo /etc/init.d/mysql start
+```
 
 ## Access from Andoid (and probably iOS)
-To enable access from an android application:
+To enable access from an android application and if you installed it from packages you probably need to use ACLs:
 GO into the admin settings, then edit the access control section to add a right.
 Add a right for your user from `0.0.0.0` to `255.255.255.255` (tune it for more security) with the type `API/RPC`
+
+If you have the Subversion backend enabled, you can use [DSub](https://github.com/daneren2005/Subsonic/releases) to stream or make your music available offline.
+Use your login and the traditional ampache server address (http://localhost/ampache) to access ampache with DSub.
