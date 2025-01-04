@@ -4,6 +4,9 @@ Here are a few tips for random administration tasks.
 
 ### Personal
 
+- From 0 to IR remote using ESP-360-Remote : [link](https://github.com/aancel/admin/wiki/ESP%E2%80%90360%E2%80%90REMOTE)
+
+
 ### Work
 
 #### Software
